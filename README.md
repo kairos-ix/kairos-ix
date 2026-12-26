@@ -144,6 +144,7 @@ and public write-ups.
 <p align="center">
 <a href="https://kairos.sahilmauryadev.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=googlechrome&logoColor=E8E8E8" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/sahil-maurya-dev" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=E8E8E8" alt="LinkedIn" /></a>
+<a href="https://tryhackme.com/p/kairosixhere" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-TryHackMe-000000?style=flat-square&logo=tryhackme&logoColor=E8E8E8" alt="TryHackMe Profile" /></a>
 </p>
 
 </div>
