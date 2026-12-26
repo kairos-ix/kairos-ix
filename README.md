@@ -74,30 +74,36 @@ labs, practical exercises, and write-ups.
 
 ## Currently
 
-Working through Phase 1 of my roadmap: networking, Linux, Python, security
-fundamentals.
+Building my security foundations through Phase 1 of my AppSec roadmap: networking,
+Linux, Python basics, and core security concepts. I'm working through TryHackMe
+and reinforcing the topics with hands-on practice in Kali Linux, isolated labs,
+and public write-ups.
 
 <br>
 
 ## Stack
 
-**Core Web**
+**Web Development**
 
 <p align="center">
 <img src="https://img.shields.io/badge/-HTML5-000000?style=flat-square&logo=html5&logoColor=E8E8E8" alt="HTML5" />
 <img src="https://img.shields.io/badge/-CSS3-000000?style=flat-square&logo=css3&logoColor=E8E8E8" alt="CSS3" />
 <img src="https://img.shields.io/badge/-JavaScript-000000?style=flat-square&logo=javascript&logoColor=E8E8E8" alt="JavaScript" />
 <img src="https://img.shields.io/badge/-React-000000?style=flat-square&logo=react&logoColor=E8E8E8" alt="React" />
-<img src="https://img.shields.io/badge/-Tailwind_CSS-000000?style=flat-square&logo=tailwindcss&logoColor=E8E8E8" alt="Tailwind" />
-<img src="https://img.shields.io/badge/-Node.js-000000?style=flat-square&logo=node.js&logoColor=E8E8E8" alt="Node" />
+<img src="https://img.shields.io/badge/-Tailwind_CSS-000000?style=flat-square&logo=tailwindcss&logoColor=E8E8E8" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/-Node.js-000000?style=flat-square&logo=node.js&logoColor=E8E8E8" alt="Node.js" />
+<img src="https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express&logoColor=E8E8E8" alt="Express.js" />
 <img src="https://img.shields.io/badge/-MongoDB-000000?style=flat-square&logo=mongodb&logoColor=E8E8E8" alt="MongoDB" />
 </p>
 
-**Security & Systems**
+**Security & Systems | Currently Learning**
 
 <p align="center">
-<img src="https://img.shields.io/badge/-Python-000000?style=flat-square&logo=python&logoColor=E8E8E8" alt="Python" />
+<img src="https://img.shields.io/badge/-Networking-000000?style=flat-square&logo=cisco&logoColor=E8E8E8" alt="Networking" />
+<img src="https://img.shields.io/badge/-Linux-000000?style=flat-square&logo=linux&logoColor=E8E8E8" alt="Linux" />
+<img src="https://img.shields.io/badge/-Python_Basics-000000?style=flat-square&logo=python&logoColor=E8E8E8" alt="Python basics" />
 <img src="https://img.shields.io/badge/-Kali_Linux-000000?style=flat-square&logo=kalilinux&logoColor=E8E8E8" alt="Kali Linux" />
+<img src="https://img.shields.io/badge/-TryHackMe-000000?style=flat-square&logo=tryhackme&logoColor=E8E8E8" alt="TryHackMe" />
 <img src="https://img.shields.io/badge/-Git-000000?style=flat-square&logo=git&logoColor=E8E8E8" alt="Git" />
 </p>
 
