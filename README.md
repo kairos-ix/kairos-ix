@@ -39,31 +39,31 @@ Linux, and security fundamentals — hands-on, not just theory.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://kairos-ix-readme.vercel.app/api/pin/?username=kairos-ix&repo=zero-to-appsec&bg_color=00000000&title_color=FFFFFF&text_color=B1B0B0&icon_color=7B7A78&border_color=3C3C3C" />
   <source media="(prefers-color-scheme: light)" srcset="https://kairos-ix-readme.vercel.app/api/pin/?username=kairos-ix&repo=zero-to-appsec&bg_color=00000000&title_color=1A1A1A&text_color=3C3C3C&icon_color=616161&border_color=B1B0B0" />
-  <img alt="zero-to-appsec" src="https://kairos-ix-readme.vercel.app/api/pin/?username=kairos-ix&repo=zero-to-appsec&bg_color=00000000&title_color=FFFFFF&text_color=B1B0B0&icon_color=7B7A78&border_color=3C3C3C" />
+  <img alt="zero-to-appsec: Application Security learning roadmap" src="https://kairos-ix-readme.vercel.app/api/pin/?username=kairos-ix&repo=zero-to-appsec&bg_color=00000000&title_color=FFFFFF&text_color=B1B0B0&icon_color=7B7A78&border_color=3C3C3C" />
 </picture>
 </a>
-<a href="https://github.com/kairos-ix/cyber-notes" target="_blank" rel="noopener noreferrer">
+<a href="https://github.com/kairos-ix/mitm-attack-lab" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://kairos-ix-readme.vercel.app/api/pin/?username=kairos-ix&repo=cyber-notes&bg_color=00000000&title_color=FFFFFF&text_color=B1B0B0&icon_color=7B7A78&border_color=3C3C3C" />
-  <source media="(prefers-color-scheme: light)" srcset="https://kairos-ix-readme.vercel.app/api/pin/?username=kairos-ix&repo=cyber-notes&bg_color=00000000&title_color=1A1A1A&text_color=3C3C3C&icon_color=616161&border_color=B1B0B0" />
-  <img alt="vigil-civic" src="https://kairos-ix-readme.vercel.app/api/pin/?username=kairos-ix&repo=cyber-notes&bg_color=00000000&title_color=FFFFFF&text_color=B1B0B0&icon_color=7B7A78&border_color=3C3C3C" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://kairos-ix-readme.vercel.app/api/pin/?username=kairos-ix&repo=mitm-attack-lab&bg_color=00000000&title_color=FFFFFF&text_color=B1B0B0&icon_color=7B7A78&border_color=3C3C3C" />
+  <source media="(prefers-color-scheme: light)" srcset="https://kairos-ix-readme.vercel.app/api/pin/?username=kairos-ix&repo=mitm-attack-lab&bg_color=00000000&title_color=1A1A1A&text_color=3C3C3C&icon_color=616161&border_color=B1B0B0" />
+  <img alt="mitm-attack-lab: ARP spoofing and traffic analysis lab" src="https://kairos-ix-readme.vercel.app/api/pin/?username=kairos-ix&repo=mitm-attack-lab&bg_color=00000000&title_color=FFFFFF&text_color=B1B0B0&icon_color=7B7A78&border_color=3C3C3C" />
 </picture>
 </a>
 <a href="https://github.com/kairos-ix/wifi-dos-attack" target="_blank" rel="noopener noreferrer">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://kairos-ix-readme.vercel.app/api/pin/?username=kairos-ix&repo=wifi-dos-attack&bg_color=00000000&title_color=FFFFFF&text_color=B1B0B0&icon_color=7B7A78&border_color=3C3C3C" />
   <source media="(prefers-color-scheme: light)" srcset="https://kairos-ix-readme.vercel.app/api/pin/?username=kairos-ix&repo=wifi-dos-attack&bg_color=00000000&title_color=1A1A1A&text_color=3C3C3C&icon_color=616161&border_color=B1B0B0" />
-  <img alt="wifi-dos-attack" src="https://kairos-ix-readme.vercel.app/api/pin/?username=kairos-ix&repo=wifi-dos-attack&bg_color=00000000&title_color=FFFFFF&text_color=B1B0B0&icon_color=7B7A78&border_color=3C3C3C" />
+  <img alt="wifi-dos-attack: WPA2 deauthentication lab on owned network" src="https://kairos-ix-readme.vercel.app/api/pin/?username=kairos-ix&repo=wifi-dos-attack&bg_color=00000000&title_color=FFFFFF&text_color=B1B0B0&icon_color=7B7A78&border_color=3C3C3C" />
+</picture>
+</a>
+<a href="https://github.com/kairos-ix/metasploit-cheatsheet" target="_blank" rel="noopener noreferrer">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://kairos-ix-readme.vercel.app/api/pin/?username=kairos-ix&repo=metasploit-cheatsheet&bg_color=00000000&title_color=FFFFFF&text_color=B1B0B0&icon_color=7B7A78&border_color=3C3C3C" />
+  <source media="(prefers-color-scheme: light)" srcset="https://kairos-ix-readme.vercel.app/api/pin/?username=kairos-ix&repo=metasploit-cheatsheet&bg_color=00000000&title_color=1A1A1A&text_color=3C3C3C&icon_color=616161&border_color=B1B0B0" />
+  <img alt="metasploit-cheatsheet: beginner-to-intermediate framework reference" src="https://kairos-ix-readme.vercel.app/api/pin/?username=kairos-ix&repo=metasploit-cheatsheet&bg_color=00000000&title_color=FFFFFF&text_color=B1B0B0&icon_color=7B7A78&border_color=3C3C3C" />
 </picture>
 </a>
 
-<a href="https://github.com/kairos-ix/mitm-attack-lab" target="_blank" rel="noopener noreferrer">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://kairos-ix-readme.vercel.app/api/pin/?username=kairos-ix&repo=mitm-attack-lab&bg_color=00000000&title_color=FFFFFF&text_color=B1B0B0&icon_color=7B7A78&border_color=3C3C3C" />
-  <source media="(prefers-color-scheme: light)" srcset="https://kairos-ix-readme.vercel.app/api/pin/?username=kairos-ix&repo=mitm-attack-lab&bg_color=00000000&title_color=1A1A1A&text_color=3C3C3C&icon_color=616161&border_color=B1B0B0" />
-  <img alt="mitm-attack-lab" src="https://kairos-ix-readme.vercel.app/api/pin/?username=kairos-ix&repo=mitm-attack-lab&bg_color=00000000&title_color=FFFFFF&text_color=B1B0B0&icon_color=7B7A78&border_color=3C3C3C" />
-</picture>
-</a>
 </p>
 
 <br>
