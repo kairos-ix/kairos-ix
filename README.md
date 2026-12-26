@@ -8,13 +8,17 @@
 
 ## About
 
-I'm a Diploma IT student in Vadodara, Gujarat, India, building toward Application
-Security. I'm early — Phase 0/1 of my own roadmap — and documenting the process in
-public rather than waiting until I "know enough" to start.
+I'm a Diploma IT student in Vadodara, India, working toward a career in
+Application Security. I'm currently building my foundations through a structured,
+self-directed roadmap and documenting what I learn in public. My focus is on
+understanding how systems work before moving deeper into finding and fixing
+security weaknesses.
 
-Day to day, I build web apps (React, Node, Express, MongoDB, Tailwind) for small
-businesses and hackathon teams. Alongside that, I'm working through networking,
-Linux, and security fundamentals — hands-on, not just theory.
+I also bring a web development background, building websites and web apps for
+small businesses and hackathon projects with React, Node.js, Express, MongoDB,
+and Tailwind CSS. I'm now connecting that development experience with security
+by strengthening my networking, Linux, and Python fundamentals through hands-on
+labs, practical exercises, and write-ups.
 
 ## What I've actually done so far
 
