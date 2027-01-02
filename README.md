@@ -8,17 +8,18 @@
 
 ## About
 
-I'm a Diploma IT student in Vadodara, India, working toward a career in
-Application Security. I'm currently building my foundations through a structured,
-self-directed roadmap and documenting what I learn in public. My focus is on
-understanding how systems work before moving deeper into finding and fixing
-security weaknesses.
+I'm a Diploma IT student in Vadodara, India, building toward a career in
+Application Security. In January 2027, I completed the full **TryHackMe
+Cyber Security 101** path, working through hands-on labs across web application
+security, OWASP concepts, Linux, networking, and core security fundamentals.
+I'm documenting the process publicly and focusing on understanding why real
+systems fail, not just how to run tools.
 
-I also bring a web development background, building websites and web apps for
-small businesses and hackathon projects with React, Node.js, Express, MongoDB,
-and Tailwind CSS. I'm now connecting that development experience with security
-by strengthening my networking, Linux, and Python fundamentals through hands-on
-labs, practical exercises, and write-ups.
+My web development background supports that direction. I've built full-stack
+applications and websites for real clients and hackathon projects using React,
+Node.js, Express, MongoDB, and Tailwind CSS. Having worked on the software side,
+I want to get better at spotting the logic and implementation mistakes that
+create vulnerabilities, and understanding how to fix them properly.
 
 ## What I've actually done so far
 
@@ -26,7 +27,8 @@ labs, practical exercises, and write-ups.
   <a href="https://github.com/kairos-ix/wifi-dos-attack" target="_blank" rel="noopener noreferrer"><code>wifi-dos-attack</code></a>
 - Practical lab: ARP poisoning / MITM and HTTP credential capture on Kali Linux —
   see <a href="https://github.com/kairos-ix/mitm-attack-lab" target="_blank" rel="noopener noreferrer"><code>mitm-attack-lab</code></a>
-- Working through TryHackMe, PortSwigger, and DVWA
+- Completed the full TryHackMe Cyber Security 101 path — January 2027
+- Continuing hands-on practice with web application security labs and write-ups
 - Lead developer for Team Kairos — built and submitted hackathon projects across
   fintech, civic-tech, and clinical data domains
 - Built and shipped full websites for real clients and hackathon teams
@@ -74,10 +76,12 @@ labs, practical exercises, and write-ups.
 
 ## Currently
 
-Building my security foundations through Phase 1 of my AppSec roadmap: networking,
-Linux, Python basics, and core security concepts. I'm working through TryHackMe
-and reinforcing the topics with hands-on practice in Kali Linux, isolated labs,
-and public write-ups.
+Completed: **TryHackMe Cyber Security 101** — January 2027.
+
+Now building deeper practical skills in web application security, OWASP Top 10,
+Linux, networking, and vulnerability analysis through hands-on labs, isolated
+experiments, and public write-ups. My long-term goal is to become an
+Application Security Engineer.
 
 <br>
 
@@ -96,7 +100,7 @@ and public write-ups.
 <img src="https://img.shields.io/badge/-MongoDB-000000?style=flat-square&logo=mongodb&logoColor=E8E8E8" alt="MongoDB" />
 </p>
 
-**Security & Systems | Currently Learning**
+**Security & Systems | AppSec Focus**
 
 <p align="center">
 <img src="https://img.shields.io/badge/-Networking-000000?style=flat-square&logo=cisco&logoColor=E8E8E8" alt="Networking" />
